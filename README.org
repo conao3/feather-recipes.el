@@ -1,10 +1,11 @@
-#+title: feather-recipes.el
 #+author: Naoya Yamashita
 #+date: <2018-10-25 Thu>
 
-[[https://github.com/conao3/feather-recipes.el][https://raw.githubusercontent.com/conao3/files/master/blob/headers/png/feather-recipes.el.png]]
-[[https://github.com/conao3/feather-recipes.el/blob/master/LICENSE][https://img.shields.io/github/license/conao3/feather-recipes.el.svg?style=flat-square]]
-[[https://github.com/conao3/feather-recipes.el/releases][https://img.shields.io/github/tag/conao3/feather-recipes.el.svg?style=flat-square]]
+#+html: <p align="center"><img src="docs/assets/banner.png" alt="feather-recipes.el: Elisp package recipes for feather.el" width="880"></p>
+#+html: <p align="center"><strong>Elisp package recipes for feather.el</strong></p>
+#+html: <p align="center"><a href="https://github.com/conao3/feather-recipes.el/releases"><img src="https://img.shields.io/github/v/tag/conao3/feather-recipes.el" alt="Latest tag"></a> <a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/feather-recipes.el" alt="License"></a> <a href="https://github.com/conao3/feather-recipes.el/stargazers"><img src="https://img.shields.io/github/stars/conao3/feather-recipes.el?style=flat" alt="GitHub stars"></a></p>
+#+html: <p align="center"><a href="#installation">Installation</a> | <a href="#usage">Usage</a> | <a href="#contributing">Contributing</a> | <a href="#license">License</a></p>
+#+html: <h1>feather-recipes.el</h1>
 
 * Overview
 

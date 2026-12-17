@@ -1,4 +1,12 @@
-#s(hash-table size 5541 test eq rehash-size 1.5 rehash-threshold 0.8125 data 
+;;; melpa_stable.el --- Feather recipe data  -*- lexical-binding: t -*-
+
+;;; Commentary:
+
+;; Generated recipe data for Feather.  Do not edit by hand.
+
+;;; Code:
+
+#s(hash-table size 5541 test eq rehash-size 1.5 rehash-threshold 0.8125 data
    (0blayout (:fetcher "github" :repo "etu/0blayout-mode" :files nil :deps nil :description "Layout grouping with ease" :url "https://github.com/etu/0blayout" :keywords ("convenience" "window-management") :authors ("Elis \"etu\" Axelsson") :maintainer "Elis \"etu\" Axelsson")
     0x0 (:fetcher "git" :repo "https://git.sr.ht/~zge/nullpointer-emacs" :files nil :deps (:emacs (24 1)) :description "Upload to 0x0.st" :url "https://git.sr.ht/~zge/nullpointer-emacs" :keywords ("comm") :authors ("Philip K. <philipk@posteo.net>") :maintainer "Philip K. <philipk@posteo.net>")
     a (:fetcher "github" :repo "plexus/a.el" :files nil :deps (:emacs (25)) :description "Associative data structure functions" :url "https://github.com/plexus/a.el" :keywords ("lisp") :authors ("Arne Brasseur <arne@arnebrasseur.net>") :maintainer "Arne Brasseur <arne@arnebrasseur.net>")
@@ -4319,3 +4327,5 @@
     ztree (:fetcher "github" :repo "fourier/ztree" :files nil :deps nil :description nil :url nil :keywords nil :authors nil :maintainer nil)
     zweilight-theme (:fetcher "github" :repo "philiparvidsson/Zweilight-Theme-for-Emacs" :files nil :deps nil :description nil :url nil :keywords nil :authors nil :maintainer nil)
    ))
+
+;;; melpa_stable.el ends here

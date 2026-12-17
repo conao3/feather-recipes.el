@@ -30,9 +30,27 @@ EVALEL := feather-recipes.el
 
 ##################################################
 
-.PHONY: all commit
+.PHONY: all check commit
 
 all: sources recipes recipes-list
+
+CHECK_EMACS ?= emacs
+CHECK_EL := feather-recipes.el $(wildcard tests/*.el) $(sort $(RECIPES) $(RECIPES-L) $(DETAILS) $(DETAILS-L))
+
+check:
+	@set -eu; \
+	tmp=$$(mktemp -d "$(CURDIR)/.check.XXXXXX"); \
+	trap 'rm -rf -- "$$tmp"' EXIT; \
+	for file in $(CHECK_EL); do \
+	  mkdir -p "$$tmp/$$(dirname "$$file")"; \
+	  cp "$$file" "$$tmp/$$file"; \
+	done; \
+	cd "$$tmp"; \
+	"$(CHECK_EMACS)" -Q --batch -L . --eval '(setq byte-compile-error-on-warn t)' \
+	  -f batch-byte-compile $(CHECK_EL); \
+	"$(CHECK_EMACS)" -Q --batch -l tests/check.el $(CHECK_EL); \
+	"$(CHECK_EMACS)" -Q --batch -L . -l tests/feather-recipes-test.elc \
+	  -f ert-run-tests-batch-and-exit
 
 sources: $(SOURCES)
 recipes: $(RECIPES) $(DETAILS)

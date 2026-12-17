@@ -1,4 +1,12 @@
-#s(hash-table size 5541 test eq rehash-size 1.5 rehash-threshold 0.8125 data 
+;;; melpa_stable.el --- Feather recipe data  -*- lexical-binding: t -*-
+
+;;; Commentary:
+
+;; Generated recipe data for Feather.  Do not edit by hand.
+
+;;; Code:
+
+#s(hash-table size 5541 test eq rehash-size 1.5 rehash-threshold 0.8125 data
    (0blayout (:fetcher "github" :repo "etu/0blayout-mode" :files nil :deps nil)
     0x0 (:fetcher "git" :repo "https://git.sr.ht/~zge/nullpointer-emacs" :files nil :deps (:emacs (24 1)))
     a (:fetcher "github" :repo "plexus/a.el" :files nil :deps (:emacs (25)))
@@ -4319,3 +4327,5 @@
     ztree (:fetcher "github" :repo "fourier/ztree" :files nil :deps nil)
     zweilight-theme (:fetcher "github" :repo "philiparvidsson/Zweilight-Theme-for-Emacs" :files nil :deps nil)
    ))
+
+;;; melpa_stable.el ends here

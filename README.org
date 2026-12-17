@@ -20,6 +20,7 @@ This repository contains recipe definitions that specify how to fetch and build 
 - [[#usage][Usage]]
 - [[#recipe-format][Recipe Format]]
 - [[#contributing][Contributing]]
+- [[#verification][Verification]]
 - [[#license][License]]
 
 * Installation
@@ -53,10 +54,24 @@ Contributions are welcome. To add or update a recipe:
 
 Please ensure your recipes follow the existing conventions in this repository.
 
+* Verification
+
+Run =make check= with Emacs available locally.  The check compiles all
+tracked Lisp sources and generated catalogs with warnings treated as
+errors, runs Checkdoc, and exercises the generator with offline ERT
+fixtures.  Build files are temporary; it does not download recipes,
+install packages, or update the checked-in data.
+
+To use another Emacs binary, run =make check CHECK_EMACS=/path/to/emacs=.
+The generator's existing positional interface is
+=emacs -Q --script feather-recipes.el INPUT OUTPUT [DETAIL] [LIST]=, with
+the input and output paths relative to the script.  Optional arguments
+use the existing convention: omit them or pass =nil= to disable them.
+
 * License
 
 #+begin_example
-Affero General Public License Version 3 (AGPLv3)
+GNU General Public License Version 3 or later (GPL-3.0-or-later)
 Copyright (c) Naoya Yamashita - https://conao3.com
 https://github.com/conao3/feather-recipes.el/blob/master/LICENSE
 #+end_example

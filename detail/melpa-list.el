@@ -1,3 +1,11 @@
+;;; melpa-list.el --- Feather recipe data  -*- lexical-binding: t -*-
+
+;;; Commentary:
+
+;; Generated recipe data for Feather.  Do not edit by hand.
+
+;;; Code:
+
 '(0blayout (:fetcher "github" :repo "etu/0blayout-mode" :files nil :deps nil :description "Layout grouping with ease" :url "https://github.com/etu/0blayout" :keywords ("convenience" "window-management") :authors ("Elis \"etu\" Axelsson") :maintainer "Elis \"etu\" Axelsson")
   0x0 (:fetcher "git" :repo "https://git.sr.ht/~zge/nullpointer-emacs" :files nil :deps (:emacs (26 1)) :description "Upload sharing to 0x0.st" :url "https://gitlab.com/willvaughn/emacs-0x0" :keywords nil :authors ("William Vaughn <https://gitlab.com/willvaughn>") :maintainer "William Vaughn <vaughnwilld@gmail.com>")
   0xc (:fetcher "github" :repo "AdamNiederer/0xc" :files nil :deps (:emacs (24 4) :s (1 11 0)) :description "Base conversion made easy" :url "http://github.com/AdamNiederer/0xc" :keywords ("base" "conversion") :authors ("Adam Niederer <adam.niederer@gmail.com>") :maintainer "Adam Niederer <adam.niederer@gmail.com>")
@@ -4318,3 +4326,5 @@
   yahoo-weather (:fetcher "github" :repo "lujun9972/yahoo-weather-mode" :files nil :deps nil :description nil :url nil :keywords nil :authors nil :maintainer nil)
   zossima (:fetcher "github" :repo "technomancy/zossima" :files ("*.el" "*.rb") :deps nil :description nil :url nil :keywords nil :authors nil :maintainer nil)
  )
+
+;;; melpa-list.el ends here
